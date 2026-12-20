@@ -4,7 +4,7 @@ const { executeProject } = require("../execute");
 const handleKeyboardInput = (projects) => {
   const key = r.GetKeyPressed();
 
-  if (key < r.KEY_A || key > r.KEY_M) return;
+  if (key < r.KEY_A || key > r.KEY_N) return;
 
   const pressedKey = String.fromCharCode(key).toUpperCase();
   const project = projects.find(({ key }) => key === pressedKey);

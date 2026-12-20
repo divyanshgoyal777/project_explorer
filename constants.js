@@ -12,6 +12,7 @@ const projects = [
   { name: "whack_a_mole", logo: "img", key: "K" },
   { name: "matterlab", logo: "img", key: "L" },
   { name: "time_machine", logo: "img", key: "M" },
+  { name: "lerp", logo: "img", key: "N" },
 ];
 
 const screen = {
