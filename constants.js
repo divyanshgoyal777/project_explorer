@@ -10,9 +10,10 @@ const projects = [
   { name: "sieve_of_eratosthenes", logo: "img", key: "I" },
   { name: "l_system", logo: "img", key: "J" },
   { name: "whack_a_mole", logo: "img", key: "K" },
-  { name: "matterlab", logo: "img", key: "L" },
-  { name: "time_machine", logo: "img", key: "M" },
-  { name: "lerp", logo: "img", key: "N" },
+  { name: "lerp", logo: "img", key: "L" },
+  { name: "matterlab", logo: "img", key: "M" },
+  { name: "time_machine", logo: "img", key: "N" },
+  { name: "voronoi_diagram", logo: "img", key: "O" },
 ];
 
 const screen = {
