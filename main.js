@@ -2,7 +2,7 @@ const r = require("raylib");
 const { projects, screen, colors } = require("./constants");
 const { drawGrid } = require("./grid/grid");
 const { drawProjects } = require("./projects/project");
-const { handleKeyboardInput } = require("./input/input");
+const { handleKeyboardInput, handleMouseInput } = require("./input/input");
 
 const initialize = () => {
   r.SetTraceLogLevel(r.LOG_NONE);
@@ -10,7 +10,10 @@ const initialize = () => {
   r.SetTargetFPS(screen.fps);
 };
 
-const update = () => handleKeyboardInput(projects);
+const update = () => {
+  handleKeyboardInput(projects);
+  handleMouseInput(projects);
+};
 
 const draw = () => {
   r.BeginDrawing();

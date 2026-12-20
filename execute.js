@@ -1,7 +1,7 @@
 const { execSync } = require("child_process");
 
 const executeProject = (name) => {
-  if (name === "lerp") {
+  if (name === "lerp" || name === "raylib_camera") {
     execSync(`cd ../../raylib/${name} && node main.js`, {
       stdio: "inherit",
     });

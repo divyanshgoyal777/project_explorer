@@ -52,7 +52,7 @@ const drawProjectTitle = (name, position, imageSize) => {
     position.x + (grid.cellWidth - titleWidth) / 2,
     position.y + (grid.cellHeight - imageSize) / 2 + imageSize + 10,
     fontSize,
-    colors.white,
+    r.WHITE,
   );
 };
 
@@ -69,7 +69,7 @@ const drawProjectKey = (key, position) => {
     colors.key,
   );
 
-  r.DrawText(key, position.x + 19, position.y + 16, 18, colors.white);
+  r.DrawText(key, position.x + 19, position.y + 16, 18, r.WHITE);
 };
 
 const drawProject = (project, index) => {

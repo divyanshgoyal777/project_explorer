@@ -14,6 +14,7 @@ const projects = [
   { name: "matterlab", logo: "img", key: "M" },
   { name: "time_machine", logo: "img", key: "N" },
   { name: "voronoi_diagram", logo: "img", key: "O" },
+  { name: "raylib_camera", logo: "img", key: "P" },
 ];
 
 const screen = {
@@ -45,8 +46,6 @@ const colors = {
   background: { r: 17, g: 24, b: 39, a: 255 },
   card: { r: 31, g: 41, b: 59, a: 255 },
   border: { r: 55, g: 65, b: 81, a: 255 },
-  white: { r: 243, g: 244, b: 246, a: 255 },
-  accent: { r: 96, g: 165, b: 250, a: 255 },
   key: { r: 37, g: 99, b: 235, a: 255 },
 };
 
