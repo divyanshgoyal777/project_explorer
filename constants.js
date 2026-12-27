@@ -1,3 +1,10 @@
+const screen = {
+  width: 1400,
+  height: 1000,
+  title: "Projects Explorer",
+  fps: 60,
+};
+
 const projects = [
   { name: "bubble_sort_visualizer", logo: "img", key: "A" },
   { name: "number_guessing_game", logo: "img", key: "B" },
@@ -19,31 +26,6 @@ const projects = [
   { name: "mandelbrot", logo: "img", key: "R" },
 ];
 
-const screen = {
-  width: 1400,
-  height: 1000,
-  title: "Projects Explorer",
-  fps: 60,
-};
-
-const createGrid = (total, screen) => {
-  const padding = 50;
-  const gap = 20;
-  const cols = Math.ceil(Math.sqrt(total));
-  const rows = Math.ceil(total / cols);
-
-  return {
-    padding,
-    gap,
-    cols,
-    rows,
-    cellWidth: (screen.width - padding * 2 - gap * (cols - 1)) / cols,
-    cellHeight: (screen.height - padding * 2 - gap * (rows - 1)) / rows,
-  };
-};
-
-const grid = createGrid(projects.length, screen);
-
 const colors = {
   background: { r: 17, g: 24, b: 39, a: 255 },
   card: { r: 31, g: 41, b: 59, a: 255 },
@@ -51,4 +33,4 @@ const colors = {
   key: { r: 37, g: 99, b: 235, a: 255 },
 };
 
-module.exports = { projects, screen, grid, colors };
+module.exports = { projects, screen, colors };

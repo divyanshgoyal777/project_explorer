@@ -1,8 +1,8 @@
 const r = require("raylib");
 const { projects, screen, colors } = require("./constants");
-const { drawGrid } = require("./grid/grid");
-const { drawProjects } = require("./projects/project");
-const { handleKeyboardInput, handleMouseInput } = require("./input/input");
+const grid = require("./grid");
+const project = require("./project");
+const input = require("./input");
 
 const initialize = () => {
   r.SetTraceLogLevel(r.LOG_NONE);
@@ -11,16 +11,16 @@ const initialize = () => {
 };
 
 const update = () => {
-  handleKeyboardInput(projects);
-  handleMouseInput(projects);
+  input.handleKeyboardInput(projects);
+  input.handleMouseInput(projects);
 };
 
 const draw = () => {
   r.BeginDrawing();
   r.ClearBackground(colors.background);
 
-  drawGrid();
-  drawProjects(projects);
+  grid.draw();
+  project.draw();
 
   r.EndDrawing();
 };
@@ -33,13 +33,7 @@ const loop = () => {
 };
 
 const cleanup = () => {
-  projects.forEach((project) => {
-    if (!project.texture) return;
-
-    r.UnloadTexture(project.texture);
-    project.texture = null;
-  });
-
+  project.cleanup();
   r.CloseWindow();
 };
 
