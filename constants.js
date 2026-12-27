@@ -15,6 +15,8 @@ const projects = [
   { name: "time_machine", logo: "img", key: "N" },
   { name: "voronoi_diagram", logo: "img", key: "O" },
   { name: "raylib_camera", logo: "img", key: "P" },
+  { name: "randomWalks", logo: "img", key: "Q" },
+  { name: "mandelbrot", logo: "img", key: "R" },
 ];
 
 const screen = {
